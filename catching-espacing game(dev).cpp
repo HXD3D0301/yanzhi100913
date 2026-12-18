@@ -30,9 +30,9 @@ void look(){
 	{
 		for(int j=0;j<mapy;j++)
 		{
-			if(i==zhuix&&j==zhuiy) cout<<"¡÷";
-			else if(i==taox&&j==taoy) cout<<"¡ð";
-			else if(Map[i][j]==1) cout<<"¡ö";
+			if(i==zhuix&&j==zhuiy) cout<<"â–³";
+			else if(i==taox&&j==taoy) cout<<"â—‹";
+			else if(Map[i][j]==1) cout<<"â– ";
 			else cout<<"  ";
 		}
 		
@@ -40,7 +40,7 @@ void look(){
 	}
 	
 	
-cout<<"ÌÓÉúÕßX:"<<taox<<" ÌÓÉúÕßY:"<<taoy<<" ×·²¶ÕßX:"<<zhuix<<" ×·²¶ÕßY:"<<zhuiy<<endl;
+cout<<"é€ƒç”Ÿè€…X:"<<taox<<" é€ƒç”Ÿè€…Y:"<<taoy<<" è¿½æ•è€…X:"<<zhuix<<" è¿½æ•è€…Y:"<<zhuiy<<endl;
 }
 void wait(){
 	
@@ -85,12 +85,12 @@ void wait(){
 
 void zhuye(){
 	system("cls");
-	cout<<"×·ÌÓÓÎÏ·²âÊÔ°æ"<<endl;
-	cout<<"1.¿ªÊ¼ÓÎÏ·"<<endl; 
+	cout<<"è¿½é€ƒæ¸¸æˆæµ‹è¯•ç‰ˆ"<<endl;
+	cout<<"1.å¼€å§‹æ¸¸æˆ"<<endl; 
 }
 void bianji(){
 	system("cls");
-	cout<<"ÊäÈëµØÍ¼´óÐ¡:(x,y)"<<endl;
+	cout<<"è¾“å…¥åœ°å›¾å¤§å°:(x,y)"<<endl;
 	cin>>mapx>>mapy; 
 	make();
 }
